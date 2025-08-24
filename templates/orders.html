@@ -1,0 +1,80 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="page rtl">
+  <h1>הזמנות</h1>
+
+  <style>
+    .rtl { direction: rtl; unicode-bidi: plaintext; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 10px 0; background: #fff; }
+    .muted { color:#666; }
+    ul { margin: 0; padding-inline-start: 20px; }
+    li { margin: 6px 0; }
+    .btns { display:inline-flex; gap: 8px; }
+    button { cursor: pointer; padding: 8px 12px; border-radius: 8px; border: 1px solid #ccc; background: #f7f7f7; }
+    button:hover { background: #efefef; }
+    a { color: #005bbb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .total { font-weight: bold; margin-top: 6px; }
+  </style>
+
+  <p class="muted">{{ school.school_name|blank }} — תקציב נותר: {{ "%.0f"|format(school.remaining_budget()) }} ₪</p>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      {% for category, message in messages %}
+        <div class="card {{ category }}">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+  {% endwith %}
+
+  {% if pending_order and pending_rows %}
+    <div class="card">
+      <h2>עגלה ממתינה לאישור</h2>
+      <ul>
+        {% for d, a, s in pending_rows %}
+          <li>
+            {{ a.activity_name|blank }} × {{ d.quantity }}
+            (ספק: {{ s.supplier_name|blank }}, מחיר ליח׳ {{ "%.0f"|format(d.unit_price) }} ₪,
+            סה״כ {{ "%.0f"|format(d.unit_price * d.quantity) }} ₪)
+            <form method="POST" action="{{ url_for('orders_remove_detail', detail_id=d.detail_id) }}" style="display:inline;">
+              <button type="submit" title="מחק פריט">מחק פריט</button>
+            </form>
+          </li>
+        {% endfor %}
+      </ul>
+      <p class="total">סה״כ לעגלה: {{ "%.0f"|format(pending_total_value) }} ₪</p>
+      <div class="btns">
+        <form method="POST" action="{{ url_for('orders_confirm') }}">
+          <button type="submit">אשר הזמנה</button>
+        </form>
+        <form method="POST" action="{{ url_for('orders_cancel') }}">
+          <button type="submit">בטל הזמנה</button>
+        </form>
+      </div>
+    </div>
+  {% else %}
+    <div class="card">
+      <p>אין עגלה ממתינה.</p>
+      <p class="muted"><a href="{{ url_for('home') }}">חזרה לחנות</a></p>
+    </div>
+  {% endif %}
+
+  <div class="card">
+    <h2>היסטוריית הזמנות (מאושרות)</h2>
+    {% if approved_rows %}
+      <ul>
+        {% for o, d, a, s in approved_rows %}
+          <li>
+            {{ o.order_date.strftime("%d/%m/%Y %H:%M") }} —
+            {{ a.activity_name|blank }} × {{ d.quantity }}
+            (ספק: {{ s.supplier_name|blank }}, מחיר ליח׳ {{ "%.0f"|format(d.unit_price) }} ₪,
+            סה״כ {{ "%.0f"|format(d.unit_price * d.quantity) }} ₪)
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>אין הזמנות מאושרות עדיין.</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

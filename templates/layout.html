@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}חנות פעילויות{% endblock %}</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --bg: #f6f7fb; --card:#ffffff; --text:#111; --muted:#666;
+      --border:#e3e3e3; --link:#0b61d8; --btn:#f7f7f7; --btn-h:#efefef;
+    }
+    html, body {
+      margin: 0; padding: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Noto Sans Hebrew", "Rubik", sans-serif;
+      direction: rtl; unicode-bidi: plaintext;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+
+    .navbar { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { font-weight: 700; }
+    .nav-links { display: inline-flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    .pill { color: var(--muted); font-size: 0.95rem; border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; background: var(--card); }
+
+    .card { border: 1px solid var(--border); border-radius: 12px; padding: 16px; background: var(--card); }
+    .row  { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+    .btn { cursor: pointer; padding: 9px 12px; border-radius: 8px; border: 1px solid #ccc; background: var(--btn); }
+    .btn:hover { background: var(--btn-h); }
+    .input, .select { padding: 10px; border: 1px solid var(--border); border-radius: 8px; width: 100%; direction: rtl; unicode-bidi: plaintext; background:#fff; min-height:44px; }
+
+    .flash { padding: 10px 14px; border-radius: 10px; margin: 10px 0; border: 1px solid var(--border); }
+    .flash.success { background: #e8f7ec; border-color: #c6ebd1; }
+    .flash.error   { background: #fdeaea; border-color: #f1c2c2; }
+    .muted { color: var(--muted); }
+  </style>
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <div class="navbar">
+    <div class="nav-inner">
+      <div class="brand">🏫 חנות פעילויות</div>
+      <div class="nav-links">
+        <a href="{{ url_for('home') }}">דף הבית</a>
+        {% if current_user.is_authenticated %}
+          <a href="{{ url_for('orders_list') }}">הזמנות</a>
+          <span class="pill">
+            מנהל: {{ current_user.manager_name|blank }}
+            {% if current_user.school %} • {{ current_user.school.school_name|blank }}{% endif %}
+          </span>
+          <a href="{{ url_for('logout') }}">התנתק</a>
+        {% else %}
+          <a href="{{ url_for('login') }}">התחברות</a>
+          <a href="{{ url_for('register') }}">הרשמה</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>

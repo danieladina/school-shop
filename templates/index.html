@@ -1,0 +1,111 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="page rtl">
+  <h1>ברוך הבא לחנות הפעילויות לבית הספר!</h1>
+
+  <div class="card">
+    <h2>{{ school.school_name|blank }}</h2>
+    <div class="row kpis">
+      <div><strong>תקציב מאושר:</strong> {{ "%.0f"|format(school.budget) }} ₪</div>
+      <div><strong>שומש:</strong> {{ "%.0f"|format(school.spent()) }} ₪</div>
+      <div><strong>נותר:</strong> {{ "%.0f"|format(school.remaining_budget()) }} ₪</div>
+    </div>
+
+    {% if has_pending %}
+      <div class="warn">
+        ⚠️ יש הזמנה שלא אושרה (סה״כ {{ "%.0f"|format(pending_total) }} ₪).
+        יש לאשר בדף <a href="{{ url_for('orders_list') }}">ההזמנות</a>.
+      </div>
+    {% endif %}
+  </div>
+
+  <style>
+    .rtl { direction: rtl; unicode-bidi: plaintext; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 10px 0; background: #fff; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .act { border: 1px solid #e6e6e6; border-radius: 12px; padding: 16px; }
+    .act-title { font-size: 1.1rem; margin-bottom: 8px; }
+    .field { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+    .price-line { font-weight: bold; }
+    .small-muted { color: #666; font-size: 0.95rem; }
+    .meta { color:#333; font-size: 0.95rem; line-height: 1.45; margin-bottom: 8px; }
+    .warn { color:#b00020; margin-top:8px; }
+    button { cursor: pointer; padding: 8px 12px; border-radius: 8px; border: 1px solid #ccc; background: #f7f7f7; }
+    button:hover { background: #efefef; }
+    select, input[type="number"] { padding: 6px; }
+    a { color: #005bbb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+
+  <div class="grid">
+    {% for a in activities %}
+      <div class="card act" data-activity-id="{{ a.activity_id }}">
+        <div class="act-title">🎯 {{ a.activity_name|blank }}</div>
+
+        <div class="meta">
+          {% set cat = a.category|blank %}{% if cat %}<div><strong>תחום:</strong> {{ cat }}</div>{% endif %}
+          {% set aud = a.audience|blank %}{% if aud %}<div><strong>קהל יעד:</strong> {{ aud }}</div>{% endif %}
+          {% set part = a.participants|blank %}{% if part %}<div><strong>כמות משתתפים:</strong> {{ part }}</div>{% endif %}
+          {% set gen = a.gender|blank %}{% if gen %}<div><strong>מגדר:</strong> {{ gen }}</div>{% endif %}
+          {% set dur = a.duration|blank %}{% if dur %}<div><strong>משך:</strong> {{ dur }}</div>{% endif %}
+          {% if a.estimated_cost is not none %}
+            <div><strong>עלות משוערת:</strong> {{ "%.0f"|format(a.estimated_cost) }} ₪</div>
+          {% endif %}
+          {% set fac = a.facilitator_note|blank %}{% if fac %}<div><strong>מי מעביר/מלווה:</strong> {{ fac }}</div>{% endif %}
+        </div>
+
+        <form method="POST" action="{{ url_for('order') }}">
+          <input type="hidden" name="activity_id" value="{{ a.activity_id }}"/>
+
+          <div class="field">
+            <label for="supplier_{{ a.activity_id }}">בחר ספק:</label>
+            <select name="supplier_id" id="supplier_{{ a.activity_id }}" class="supplier-select">
+              {% for s in a.suppliers %}
+                <option value="{{ s.supplier_id }}" data-price="{{ s.price }}">{{ s.supplier_name|blank }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="qty_{{ a.activity_id }}">כמות:</label>
+            <input type="number" name="quantity" id="qty_{{ a.activity_id }}" min="1" value="1" style="width:90px">
+          </div>
+
+          <div class="field price-line">
+            מחיר ליחידה: <span class="unit-price">—</span> ₪
+          </div>
+          <div class="small-muted">
+            סה״כ (משוער): <span class="total-price">—</span> ₪
+          </div>
+
+          <div class="field" style="margin-top:10px">
+            <button type="submit">הוסף לעגלה</button>
+          </div>
+        </form>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.card.act').forEach(function(card) {
+    const supplierSelect = card.querySelector('.supplier-select');
+    const qtyInput = card.querySelector('input[name="quantity"]');
+    const unitPriceEl = card.querySelector('.unit-price');
+    const totalPriceEl = card.querySelector('.total-price');
+
+    function updatePrices() {
+      const opt = supplierSelect.options[supplierSelect.selectedIndex];
+      const unit = parseFloat(opt.getAttribute('data-price')) || 0;
+      const qty = Math.max(1, parseInt(qtyInput.value || '1', 10));
+      unitPriceEl.textContent = unit.toLocaleString('he-IL', {maximumFractionDigits: 0});
+      totalPriceEl.textContent = (unit * qty).toLocaleString('he-IL', {maximumFractionDigits: 0});
+    }
+
+    supplierSelect.addEventListener('change', updatePrices);
+    qtyInput.addEventListener('input', updatePrices);
+    updatePrices();
+  });
+</script>
+{% endblock %}

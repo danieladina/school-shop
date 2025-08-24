@@ -1,0 +1,372 @@
+[
+  {
+    "activity_name": "כיתות ז'",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "סדרת מפגשי דפוסי חשיבה בכיתה",
+    "category": "חוסן ומסוגלות",
+    "audience": "תלמידי כיתות ז'-ט'\\ סדנא מותאמת לתלמידות בלבד",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8 מפגשים (מפגש = שיעור כפול)",
+    "estimated_cost": 3000.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "תהליך יזמות שנתי",
+    "category": "חוסן ומסוגלות ותמונת עתיד",
+    "audience": "חטיבת ביניים ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8-12 מפגשים  (מפגש = שיעור כפול)",
+    "estimated_cost": 12000.0,
+    "facilitator_note": "רשות החדשנות (יוניסטרים)"
+  },
+  {
+    "activity_name": "יום \"שיא-טק\"",
+    "category": "תמונת עתיד",
+    "audience": "חטיבה ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "יום שיא",
+    "estimated_cost": 1200.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "כיתות ח'",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "סדרת מפגשי דפוסי חשיבה בכיתה",
+    "category": "חוסן ומסוגלות",
+    "audience": "תלמידי כיתות ז'-ט'\\ סדנא מותאמת לתלמידות בלבד",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8 מפגשים (מפגש = שיעור כפול)",
+    "estimated_cost": 3000.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "תהליך יזמות שנתי",
+    "category": "חוסן ומסוגלות ותמונת עתיד",
+    "audience": "חטיבת ביניים ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8-12 מפגשים  (מפגש = שיעור כפול)",
+    "estimated_cost": 12000.0,
+    "facilitator_note": "רשות החדשנות (יוניסטרים)"
+  },
+  {
+    "activity_name": "האקתון כיתתי",
+    "category": "חוסן ומסוגלות ותמונת עתיד",
+    "audience": "תלמידי כיתות ח'-ט'",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "2-3 ימים מרוכזים",
+    "estimated_cost": 4000.0,
+    "facilitator_note": "רשות החדשנות (יוניסטרים)"
+  },
+  {
+    "activity_name": "סדנאת תמונת עתיד",
+    "category": "תמונת עתיד",
+    "audience": "כיתה ח-י",
+    "participants": "עד 100 תלמידים",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 600.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "ביקור בחברת הייטק",
+    "category": "תמונת עתיד",
+    "audience": "תלמידי כיתות ח'-י'",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 500.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "יום \"שיא-טק\"",
+    "category": "תמונת עתיד",
+    "audience": "חטיבה ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "יום שיא",
+    "estimated_cost": 1200.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "כיתות ט'",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "סדרת מפגשי דפוסי חשיבה בכיתה",
+    "category": "חוסן ומסוגלות",
+    "audience": "תלמידי כיתות ז'-ט'\\ סדנא מותאמת לתלמידות בלבד",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8 מפגשים (מפגש = שיעור כפול)",
+    "estimated_cost": 3000.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "תהליך יזמות שנתי",
+    "category": "חוסן ומסוגלות ותמונת עתיד",
+    "audience": "חטיבת ביניים ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "4-8-12 מפגשים  (מפגש = שיעור כפול)",
+    "estimated_cost": 12000.0,
+    "facilitator_note": "רשות החדשנות (יוניסטרים)"
+  },
+  {
+    "activity_name": "האקתון כיתתי",
+    "category": "חוסן ומסוגלות ותמונת עתיד",
+    "audience": "תלמידי כיתות ח'-ט'",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "2-3 ימים מרוכזים",
+    "estimated_cost": 4000.0,
+    "facilitator_note": "רשות החדשנות (יוניסטרים)"
+  },
+  {
+    "activity_name": "סדנאת תמונת עתיד",
+    "category": "תמונת עתיד",
+    "audience": "כיתה ח-י",
+    "participants": "עד 100 תלמידים",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 600.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "ביקור בחברת הייטק",
+    "category": "תמונת עתיד",
+    "audience": "תלמידי כיתות ח'-י'",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 500.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "יום \"שיא-טק\"",
+    "category": "תמונת עתיד",
+    "audience": "חטיבה ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "יום שיא",
+    "estimated_cost": 1200.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "יום חשיפה בית ספרי למקצועות ההייטק",
+    "category": "תמונת עתיד",
+    "audience": "הורי כיתות ט'",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 600.0,
+    "facilitator_note": "נתיבי אודי/מרכז לחינוך סייבר/ מטריקס"
+  },
+  {
+    "activity_name": "כיתות י'",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "פיתוח חוסן ויכולות למידה למניעת נשירה",
+    "category": "מניעת נשירה",
+    "audience": "תלמידי התיכון (י'-יא')",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "4-8 מפגשים  (מפגש = שיעור כפול)",
+    "estimated_cost": 3000.0,
+    "facilitator_note": "נתיבי אודי / מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "סדנת קבוצת השווים",
+    "category": "חוסן ומניעת נשירה",
+    "audience": "כיתות י-יא",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל אבל עדיפות לקבוצת אם",
+    "duration": "4 מפגשים (מפגש = שיעור כפול)",
+    "estimated_cost": null,
+    "facilitator_note": "מטריקס (הפעלה של מצמיחים)"
+  },
+  {
+    "activity_name": "סדנת קבוצת השווים",
+    "category": "חוסן ומניעת נשירה",
+    "audience": "כיתות י-יא",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל אבל עדיפות לקבוצת אם",
+    "duration": "4 מפגשים (מפגש = שיעור כפול)",
+    "estimated_cost": null,
+    "facilitator_note": "מטריקס (הפעלה של מצמיחים)"
+  },
+  {
+    "activity_name": "סדנאת תמונת עתיד",
+    "category": "תמונת עתיד",
+    "audience": "כיתה ח-י",
+    "participants": "עד 100 תלמידים",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 600.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "ביקור בחברת הייטק",
+    "category": "תמונת עתיד",
+    "audience": "תלמידי כיתות ח'-י'",
+    "participants": "כיתה",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 500.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "יום \"שיא-טק\"",
+    "category": "תמונת עתיד",
+    "audience": "חטיבה ותיכון",
+    "participants": "כיתה",
+    "gender": "ניתן להפעיל",
+    "duration": "יום שיא",
+    "estimated_cost": 1200.0,
+    "facilitator_note": "משרד המדע"
+  },
+  {
+    "activity_name": "כיתה יא'",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "חשיפה ליחידות טכנולוגיות בצבא",
+    "category": "תמונת עתיד",
+    "audience": "תלמידי כיתה י\"א",
+    "participants": "קבוצה - עד 25 תלמידים",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 600.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר"
+  },
+  {
+    "activity_name": "מנטורינג בין תלמידים (ניתן לעשות בתוך הכיתה/בין השכבות/דגש מגדרי)",
+    "category": "מניעת נשירה",
+    "audience": "תלמידי חטיבה ותיכון",
+    "participants": "קבוצה - עד 25 תלמידים",
+    "gender": "nan",
+    "duration": "תהליך שנתי",
+    "estimated_cost": 5000.0,
+    "facilitator_note": "נתיבי אודי/ מרכז לחינוך סייבר/ מטריקס"
+  },
+  {
+    "activity_name": "הורים",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "הסברה במהלך יום ההורים על בגרות היטק",
+    "category": "תמונת עתיד",
+    "audience": "הורים",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "מפגש",
+    "estimated_cost": 0.0,
+    "facilitator_note": "פנים בית ספר"
+  },
+  {
+    "activity_name": "מפגש זום לקראת בחירת מגמות",
+    "category": "תמונת עתיד",
+    "audience": "הורים",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "מפגש",
+    "estimated_cost": 0.0,
+    "facilitator_note": "פנים בית ספר"
+  },
+  {
+    "activity_name": "סדנת דפוס חשיבה מתפתח",
+    "category": "חוסן ומסוגלות",
+    "audience": "הורים",
+    "participants": "קבוצה - עד 25 הורים",
+    "gender": "nan",
+    "duration": "1-2 מפגשים",
+    "estimated_cost": 1200.0,
+    "facilitator_note": "מטריקס"
+  },
+  {
+    "activity_name": "השתלמות בית ספרית בדפוס חשיבה מתפתח",
+    "category": "חוסן ומסוגלות",
+    "audience": "מורים",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "1-2 מפגשים",
+    "estimated_cost": null,
+    "facilitator_note": "מטריקס (מיטיב, סגול)"
+  },
+  {
+    "activity_name": "צוות בית הספר",
+    "category": "nan",
+    "audience": "nan",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": null,
+    "facilitator_note": "nan"
+  },
+  {
+    "activity_name": "ביקור צוות בית הספר בחברת הייטק",
+    "category": "תמונת עתיד",
+    "audience": "צוות בית הספר",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "יום שיא",
+    "estimated_cost": 500.0,
+    "facilitator_note": "נתיבי אודי/מרכז לחינוך סייבר/ מטריקס"
+  },
+  {
+    "activity_name": "סדנת קמפיין בית ספרי ציר מנטלי ופרסומים",
+    "category": "חוסן ומסוגלות/תמונת עתיד",
+    "audience": "תלמידים ומורים",
+    "participants": "nan",
+    "gender": "nan",
+    "duration": "nan",
+    "estimated_cost": 2000.0,
+    "facilitator_note": "מטריקס"
+  }
+]

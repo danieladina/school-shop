@@ -1,0 +1,49 @@
+{% extends "layout.html" %}
+{% block title %}התחברות | חנות פעילויות{% endblock %}
+{% block content %}
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="flash {{ category }}">{{ message }}</div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<div class="auth-card">
+  <h1>התחברות</h1>
+
+  <form method="POST" action="{{ url_for('login') }}">
+    <div class="field">
+      <label for="email_or_phone">מייל מנהל או טלפון</label>
+      <input class="input" id="email_or_phone" name="email_or_phone"
+             type="text" placeholder="manager@school.org או 052-..." required />
+    </div>
+
+    <div class="field">
+      <label for="password">סיסמה</label>
+      <input class="input" id="password" name="password" type="password" placeholder="••••" required />
+    </div>
+
+    <label class="check">
+      <input type="checkbox" id="remember" name="remember" />
+      זכור אותי במחשב זה
+    </label>
+
+    <div class="actions">
+      <button class="btn" type="submit">התחבר</button>
+      <a class="muted" href="{{ url_for('register') }}">אין לך משתמש? להרשמה</a>
+    </div>
+  </form>
+</div>
+
+<style>
+  .auth-card{ max-width:520px; margin:36px auto; padding:24px 20px; background:var(--card);
+              border:1px solid var(--border); border-radius:16px; }
+  .auth-card h1{ margin:0 0 16px; font-size:2rem; line-height:1.2; }
+  .field{ margin-bottom:12px; }
+  .field label{ display:block; margin-bottom:6px; }
+  .check{ display:flex; align-items:center; gap:8px; margin:6px 0 10px; }
+  .actions{ display:flex; align-items:center; gap:12px; margin-top:4px; }
+</style>
+{% endblock %}
